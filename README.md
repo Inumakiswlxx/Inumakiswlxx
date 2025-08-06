@@ -48,9 +48,8 @@
 
 ## 📫 Связь со мной
 
-- Telegram: [@your_username](https://t.me/your_username)
-- Email: your_email@example.com
-- LinkedIn: [Ваш профиль](https://linkedin.com/in/ваш-профиль)
+- Telegram: [@your_username](https://t.me/iamavazov)
+- Email: yutaaaspc@gmail.com
 
 ---
 
