@@ -1,4 +1,4 @@
-<h1 align="center">Привет! 👋 Меня зовут Inumaki</h1>
+<h1 align="center">Привет! 👋 Меня зовут Samandar</h1>
 
 <p align="center">
   🚀 Я — разработчик с опытом в Flutter, Python и Data Science.  
